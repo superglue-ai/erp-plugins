@@ -1,0 +1,6 @@
+{
+  "name": "superglue",
+  "description": "ERP plugins for Claude Code by superglue",
+  "owner": { "name": "superglue" },
+  "plugins": [{ "name": "superglue-intacct", "source": "./plugins/intacct" }]
+}

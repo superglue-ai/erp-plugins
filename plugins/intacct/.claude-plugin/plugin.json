@@ -1,0 +1,18 @@
+{
+  "name": "superglue-intacct",
+  "displayName": "Finance for Sage Intacct",
+  "version": "0.2.0",
+  "description": "Financial statements, aging, any record and its history from Sage Intacct, and drafts for journal entries, bills, invoices and orders.",
+  "author": {
+    "name": "superglue",
+    "url": "https://superglue.ai"
+  },
+  "homepage": "https://superglue.ai",
+  "repository": "https://github.com/superglue-ai/erp-plugins",
+  "license": "MIT",
+  "keywords": ["sage-intacct", "erp", "accounting"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/superglue-ai/erp-plugins/blob/main/plugins/intacct/README.md",
+  "supportUrl": "https://github.com/superglue-ai/erp-plugins/issues",
+  "privacyPolicyUrl": "https://superglue.ai/privacy_policy/"
+}
