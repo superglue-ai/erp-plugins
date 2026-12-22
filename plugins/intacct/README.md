@@ -11,7 +11,7 @@ claude plugin install superglue-intacct@superglue
 
 ## Connect
 
-1. In Claude Code, run `/mcp`, select `intacct` and choose to authenticate. In the Claude or ChatGPT app, choose Connect.
+1. In Claude Code, run `/mcp`, select `superglue-intacct` and choose to authenticate. In the Claude or ChatGPT app, choose Connect.
 2. Choose if it may save drafts, then sign in to Sage Intacct.
 
 The first person in a company needs an Intacct administrator to allow the app. The sign-in page shows the steps and the client ID.
@@ -41,5 +41,5 @@ The assistant can save journal entries, bills, invoices, purchase orders, sales 
 
 ## Problems
 
-- **Error `invalid_client` after sign-in:** Intacct needs some minutes to activate a new app. Try again later. If it stays, ask your administrator to check the authorized client applications.
-- **Sign in again:** run `/mcp`, select `intacct` and authenticate.
+- **Error `invalid_client` in Sage Intacct:** the app is not allowed in your company yet. An administrator adds the client ID from the sign-in page under Authorized client applications. A new entry can take a few minutes to work. Then go back to the sign-in page and continue again.
+- **Sign in again:** in the Claude or ChatGPT app, open the connector settings and connect again. In Claude Code, run `/mcp`, select `superglue-intacct` and authenticate.

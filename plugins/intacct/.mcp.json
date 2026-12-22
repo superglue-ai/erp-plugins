@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "intacct": { "type": "http", "url": "https://connect.superglue.ai/intacct/mcp" }
+    "superglue-intacct": { "type": "http", "url": "https://connect.superglue.ai/intacct/mcp" }
   }
 }
