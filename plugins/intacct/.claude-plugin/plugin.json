@@ -1,7 +1,7 @@
 {
   "name": "superglue-intacct",
   "displayName": "Finance for Sage Intacct",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Financial statements, aging, any record and its history from Sage Intacct, and drafts for journal entries, bills, invoices and orders.",
   "author": {
     "name": "superglue",
